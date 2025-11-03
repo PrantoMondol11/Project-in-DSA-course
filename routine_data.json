@@ -1,0 +1,206 @@
+{
+    "TIME_SLOTS": [
+        "09:00-10:00",
+        "10:00-11:00",
+        "11:00-12:00",
+        "12:00-13:00",
+        "13:00-14:00",
+        "14:00-15:00",
+        "15:00-16:00",
+        "16:00-17:00"
+    ],
+    "DAYS": [
+        "Sunday",
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday"
+    ],
+    "BREAK_TIME": "13:00-14:00",
+    "COURSES_BY_YEAR": {
+        "1st Year": {
+            "CSE1100": [3, "Prof. X"],
+            "CSE1101": [2, "Prof. X"],
+            "CSE1103": [3, "Asso. Prof. Y"],
+            "CSE1104": [2, "Asso. Prof. Y"],
+            "CSE1105": [3, "Prof. Z"],
+            "CSE1106": [2, "Prof. Z"],
+            "CSE1107": [3, "Asso. Prof. W"],
+            "CSE1108": [2, "Asso. Prof. W"]
+        },
+        "2nd Year": {
+            "CSE2100": [3, "Prof. A"],
+            "CSE2101": [2, "Prof. A"],
+            "CSE2103": [3, "Asso. Prof. B"],
+            "CSE2104": [2, "Asso. Prof. B"],
+            "CSE2105": [3, "Prof. C"],
+            "CSE2106": [2, "Prof. C"],
+            "CSE2107": [3, "Asso. Prof. D"],
+            "CSE2108": [2, "Asso. Prof. D"]
+        },
+        "3rd Year": {
+            "CSE3100": [3, "Prof. E"],
+            "CSE3101": [2, "Prof. E"],
+            "CSE3103": [3, "Asso. Prof. F"],
+            "CSE3104": [2, "Asso. Prof. F"],
+            "CSE3105": [3, "Prof. G"],
+            "CSE3106": [2, "Prof. G"],
+            "CSE3107": [3, "Asso. Prof. H"],
+            "CSE3108": [2, "Asso. Prof. H"]
+        },
+        "4th Year": {
+            "CSE4100": [3, "Prof. I"],
+            "CSE4101": [2, "Prof. I"],
+            "CSE4103": [3, "Asso. Prof. J"],
+            "CSE4104": [2, "Asso. Prof. J"],
+            "CSE4105": [3, "Prof. K"],
+            "CSE4106": [2, "Prof. K"],
+            "CSE4107": [3, "Asso. Prof. L"],
+            "CSE4108": [2, "Asso. Prof. L"]
+        }
+    },
+    "TEACHER_RANKINGS": {
+        "Prof. X": 1,
+        "Prof. Z": 2,
+        "Asso. Prof. Y": 3,
+        "Asso. Prof. W": 4,
+        "Prof. A": 5,
+        "Prof. C": 6,
+        "Asso. Prof. B": 7,
+        "Asso. Prof. D": 8,
+        "Prof. E": 9,
+        "Prof. G": 10,
+        "Asso. Prof. F": 11,
+        "Asso. Prof. H": 12,
+        "Prof. I": 13,
+        "Prof. K": 14,
+        "Asso. Prof. J": 15,
+        "Asso. Prof. L": 16
+    },
+    "TEACHER_PREFERENCES": {
+        "Prof. X": [
+            ["Sunday", "09:00-10:00"],
+            ["Monday", "09:00-10:00"],
+            ["Tuesday", "09:00-10:00"],
+            ["Sunday", "10:00-11:00"],
+            ["Monday", "10:00-11:00"],
+            ["Tuesday", "10:00-11:00"],
+            ["Wednesday", "09:00-10:00"],
+            ["Thursday", "09:00-10:00"]
+        ],
+        "Prof. Z": [
+            ["Sunday", "11:00-12:00"],
+            ["Monday", "11:00-12:00"],
+            ["Tuesday", "11:00-12:00"],
+            ["Wednesday", "11:00-12:00"],
+            ["Thursday", "11:00-12:00"],
+            ["Sunday", "10:00-11:00"],
+            ["Monday", "10:00-11:00"],
+            ["Tuesday", "10:00-11:00"]
+        ],
+        "Asso. Prof. Y": [
+            ["Sunday", "14:00-15:00"],
+            ["Monday", "14:00-15:00"],
+            ["Tuesday", "14:00-15:00"],
+            ["Wednesday", "14:00-15:00"],
+            ["Thursday", "14:00-15:00"],
+            ["Sunday", "15:00-16:00"],
+            ["Monday", "15:00-16:00"],
+            ["Tuesday", "15:00-16:00"]
+        ],
+        "Asso. Prof. W": [
+            ["Sunday", "15:00-16:00"],
+            ["Monday", "15:00-16:00"],
+            ["Tuesday", "15:00-16:00"],
+            ["Wednesday", "15:00-16:00"],
+            ["Thursday", "15:00-16:00"],
+            ["Sunday", "16:00-17:00"],
+            ["Monday", "16:00-17:00"],
+            ["Tuesday", "16:00-17:00"]
+        ],
+        "Prof. A": [
+            ["Sunday", "09:00-10:00"],
+            ["Monday", "09:00-10:00"],
+            ["Tuesday", "09:00-10:00"],
+            ["Wednesday", "09:00-10:00"],
+            ["Thursday", "09:00-10:00"]
+        ],
+        "Prof. C": [
+            ["Sunday", "10:00-11:00"],
+            ["Monday", "10:00-11:00"],
+            ["Tuesday", "10:00-11:00"],
+            ["Wednesday", "10:00-11:00"],
+            ["Thursday", "10:00-11:00"]
+        ],
+        "Asso. Prof. B": [
+            ["Sunday", "14:00-15:00"],
+            ["Monday", "14:00-15:00"],
+            ["Tuesday", "14:00-15:00"],
+            ["Wednesday", "14:00-15:00"],
+            ["Thursday", "14:00-15:00"]
+        ],
+        "Asso. Prof. D": [
+            ["Sunday", "15:00-16:00"],
+            ["Monday", "15:00-16:00"],
+            ["Tuesday", "15:00-16:00"],
+            ["Wednesday", "15:00-16:00"],
+            ["Thursday", "15:00-16:00"]
+        ],
+        "Prof. E": [
+            ["Sunday", "11:00-12:00"],
+            ["Monday", "11:00-12:00"],
+            ["Tuesday", "11:00-12:00"],
+            ["Wednesday", "11:00-12:00"],
+            ["Thursday", "11:00-12:00"]
+        ],
+        "Prof. G": [
+            ["Sunday", "09:00-10:00"],
+            ["Monday", "09:00-10:00"],
+            ["Tuesday", "09:00-10:00"],
+            ["Wednesday", "09:00-10:00"],
+            ["Thursday", "09:00-10:00"]
+        ],
+        "Asso. Prof. F": [
+            ["Sunday", "16:00-17:00"],
+            ["Monday", "16:00-17:00"],
+            ["Tuesday", "16:00-17:00"],
+            ["Wednesday", "16:00-17:00"],
+            ["Thursday", "16:00-17:00"]
+        ],
+        "Asso. Prof. H": [
+            ["Sunday", "14:00-15:00"],
+            ["Monday", "14:00-15:00"],
+            ["Tuesday", "14:00-15:00"],
+            ["Wednesday", "14:00-15:00"],
+            ["Thursday", "14:00-15:00"]
+        ],
+        "Prof. I": [
+            ["Sunday", "10:00-11:00"],
+            ["Monday", "10:00-11:00"],
+            ["Tuesday", "10:00-11:00"],
+            ["Wednesday", "10:00-11:00"],
+            ["Thursday", "10:00-11:00"]
+        ],
+        "Prof. K": [
+            ["Sunday", "11:00-12:00"],
+            ["Monday", "11:00-12:00"],
+            ["Tuesday", "11:00-12:00"],
+            ["Wednesday", "11:00-12:00"],
+            ["Thursday", "11:00-12:00"]
+        ],
+        "Asso. Prof. J": [
+            ["Sunday", "15:00-16:00"],
+            ["Monday", "15:00-16:00"],
+            ["Tuesday", "15:00-16:00"],
+            ["Wednesday", "15:00-16:00"],
+            ["Thursday", "15:00-16:00"]
+        ],
+        "Asso. Prof. L": [
+            ["Sunday", "16:00-17:00"],
+            ["Monday", "16:00-17:00"],
+            ["Tuesday", "16:00-17:00"],
+            ["Wednesday", "16:00-17:00"],
+            ["Thursday", "16:00-17:00"]
+        ]
+    }
+} 
